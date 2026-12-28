@@ -25,11 +25,10 @@ This repository documents my journey of learning Spring Boot through hands-on co
 | ✅ | Application Properties |
 | ✅ | CRUD Project Development |
 | ✅ | Servlets, Tomcat & WAR Files |
-| ⬜ | MySQL Integration |
-| ⬜ | Spring Data JPA |
-| ⬜ | Hibernate Fundamentals |
-| ⬜ | DTO & Validation |
-| ⬜ | Exception Handling |
+| ✅ | MySQL Integration |
+| ✅ | Hibernate Fundamentals |
+| ✅ | DTO & Validation |
+| ✅ | Exception Handling |
 | ⬜ | Profiles & YAML |
 | ⬜ | Filters & Interceptors |
 | ⬜ | JPA Relationships |
